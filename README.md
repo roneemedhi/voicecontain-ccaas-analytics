@@ -2,7 +2,8 @@
 
 > **Contact-center conversational AI containment and customer journey analytics engine.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://voicecontain-analyti-muub.bolt.host/)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **VoiceContain** provides Contact Center as a Service (CCaaS) and CX product teams with visibility into voice/chat AI containment rates, drop-off triggers, and human-agent escalation bottlenecks across complex customer journeys.
